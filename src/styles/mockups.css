@@ -1,0 +1,195 @@
+.preview {
+  aspect-ratio: 1.75;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  container-type: inline-size;
+  color: #131724;
+  background: #ece9ff;
+}
+.nexus {
+  background: linear-gradient(130deg, #e4eeff, #b2c9f9);
+}
+.ride {
+  background: linear-gradient(145deg, #d5f6ed, #9dd3cc);
+}
+.expense {
+  background: linear-gradient(140deg, #e6dcff, #baadf2);
+}
+.learn {
+  background: linear-gradient(145deg, #d4dfff, #8a9de7);
+}
+.preview svg {
+  width: 1.8cqw;
+  height: auto;
+  flex: none;
+}
+.window,
+.phone {
+  margin-top: 7cqw;
+  background: #fff;
+  box-shadow:
+    0 3cqw 7cqw #212b5144,
+    0 1cqw 1cqw #1e1d4312;
+  font-size: 1.65cqw;
+}
+.window {
+  width: 83%;
+  border-radius: 2cqw;
+  padding: 0 3cqw 6cqw;
+}
+.mockbar,
+.mockbar b,
+.preview span {
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+}
+.mockbar {
+  height: 9cqw;
+  justify-content: space-between;
+}
+.mockbar b {
+  font-size: 2.5cqw;
+  letter-spacing: -0.08cqw;
+}
+.mockbar svg {
+  width: 2.5cqw;
+}
+.product {
+  display: flex;
+  align-items: center;
+  background: #edf1f9;
+  border-radius: 1.2cqw;
+  padding: 1cqw 2cqw 1cqw 6cqw;
+  margin-bottom: 3cqw;
+}
+.product svg {
+  width: 36cqw;
+  filter: drop-shadow(1cqw 1.7cqw 1cqw #353a5b50);
+}
+.product b {
+  font: 700 5.2cqw/1 Space;
+  letter-spacing: -0.3cqw;
+  margin: 1.7cqw 0 3cqw;
+  display: block;
+}
+.product div {
+  flex: 1;
+}
+.product span,
+.lesson > div + div span {
+  background: #171922;
+  color: white;
+  border-radius: 1cqw;
+  padding: 1.2cqw 2cqw;
+  width: fit-content;
+}
+.product span svg {
+  width: 1.8cqw;
+}
+.shop > b {
+  font-size: 2.4cqw;
+}
+.phone {
+  margin-top: 4.5cqw;
+  width: 34%;
+  border: 1cqw solid #14141b;
+  border-radius: 4.6cqw;
+  padding: 0 2.2cqw 6cqw;
+  font-size: 1.8cqw;
+}
+.phone > .mockbar {
+  height: 8cqw;
+}
+.phone .map {
+  width: calc(100% + 4.4cqw);
+  max-width: none;
+  margin-left: -2.2cqw;
+}
+.phone > b {
+  display: block;
+  font-size: 2.4cqw;
+  margin: 1.7cqw 0;
+}
+.phone span {
+  padding: 1.4cqw;
+  background: #f4f4f7;
+  border-radius: 1cqw;
+  margin-bottom: 1cqw;
+}
+.phone span b {
+  margin-left: auto;
+}
+.balance {
+  padding: 2.5cqw;
+  color: white;
+  background: #6543e4;
+  border-radius: 2cqw;
+}
+.balance b {
+  font-size: 3.7cqw;
+  display: block;
+}
+.balance div {
+  height: 12cqw;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.68cqw;
+  margin-top: 1cqw;
+}
+.balance i {
+  background: #c2b4ff;
+  flex: 1;
+  border-radius: 0.4cqw;
+}
+.balance i:nth-child(6) {
+  background: white;
+}
+.editor {
+  background: #191b29;
+  color: white;
+}
+.editor svg,
+.editor i {
+  color: #89cdfd;
+}
+.lesson {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 3cqw;
+  border-top: 1px solid #363846;
+  padding-top: 3cqw;
+}
+.lesson small {
+  color: #99aafa;
+}
+.lesson b {
+  display: block;
+  font-size: 2.5cqw;
+  margin-bottom: 2cqw;
+}
+.lesson span {
+  padding: 1cqw;
+  color: #e0e1f2;
+}
+.lesson span:nth-of-type(3) {
+  background: #343754;
+  border-radius: 0.6cqw;
+}
+.lesson pre {
+  background: #0e101d;
+  padding: 2cqw;
+  font: 1.9cqw/1.6 Mono;
+  border-radius: 1cqw;
+}
+.lesson em {
+  color: #ce91fd;
+}
+.lesson > div + div span {
+  background: #6555f1;
+  margin-top: 1.5cqw;
+}
